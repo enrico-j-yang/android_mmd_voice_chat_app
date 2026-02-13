@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>MMD Viewer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 渲染容器 (Three.js 会在这里创建 canvas) -->
+    <div id="container"></div>
+    
+    <!-- 加载提示 -->
+    <div id="loading">加载中...</div>
+    
+    <!-- 错误提示 -->
+    <div id="error"></div>
+
+    <!-- Three.js 核心库 -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.150.0/build/three.min.js"></script>
+    
+    <!-- MMD 扩展库 -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.150.0/examples/js/loaders/MMDLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.150.0/examples/js/animation/MMDAnimationHelper.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.150.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <!-- 主渲染逻辑 -->
+    <script src="js/mmd-viewer.js"></script>
+</body>
+</html>

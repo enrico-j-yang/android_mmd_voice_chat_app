@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MMD Viewer</string>
+    <string name="select_model">选择模型</string>
+    <string name="select_motion">选择动作</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="stop">停止</string>
+    <string name="loading">加载中…</string>
+    <string name="no_model_loaded">未加载模型</string>
+    <string name="no_motion_loaded">未加载动作</string>
+    <string name="error_title">错误</string>
+    <string name="error_file_not_found">文件未找到</string>
+    <string name="error_invalid_format">无效的文件格式</string>
+    <string name="error_opengl">渲染错误，您的设备可能不支持此功能</string>
+    <string name="error_incompatible_motion">动作与模型不兼容</string>
+    <string name="error_unknown">未知错误，请重试</string>
+    <string name="ok">确定</string>
+</resources>
